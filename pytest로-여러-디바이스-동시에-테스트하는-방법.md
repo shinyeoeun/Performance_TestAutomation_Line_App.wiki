@@ -1,4 +1,4 @@
-# 1. 필요한 라이브러리 설치
+## 1. 필요한 라이브러리 설치
 
 ```sh
 pip install pytest
@@ -20,7 +20,7 @@ Java TestNG처럼 Capability값들을 파라미터화 해서 던지는 방식(pa
 pytest -n {실행하려고하는 CPU의 수}
 ```
 
-# 2. 스크립트 작성
+## 2. 스크립트 작성
 파이썬 파일을 생성하여 아래와 같이 스크립트 작성. <br/>
 테스트를 위해 실물 디바이스 2대(갤럭시 S10, Pixel 3)에서 Chrome앱을 실행하고 10초간 대기하는 시나리오로 작성함.
 
@@ -65,7 +65,7 @@ def test_sum(udid, systemPort):
 pytest -n 2 pytest_test_shin.py
 ```
 
-# 4.동작 확인
+## 4.동작 확인
  2개의 디바이스에서 스크립트가 동시에 수행되고 아래와 같이 Pass메시지가 출력되면 OK! 
 ![2020-01-22_18h08_43](https://user-images.githubusercontent.com/25470405/75940515-a56fd680-5ed0-11ea-90dc-7562e18605ae.png)
 
